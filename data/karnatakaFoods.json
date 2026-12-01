@@ -1,0 +1,13 @@
+[
+  { "id": "jolada-rotti", "name": "Jolada Rotti (Jowar Bhakri)", "unit": "1 medium rotti (45g)", "calories": 115, "protein": 3.4, "carbs": 23.5, "fats": 0.6, "diet": ["veg", "egg", "non-veg", "jain"], "meal": ["lunch", "dinner"] },
+  { "id": "ennegayi", "name": "Badanekayi Ennegayi (Stuffed Brinjal)", "unit": "1 katori (150g)", "calories": 185, "protein": 4.2, "carbs": 14.0, "fats": 12.5, "diet": ["veg", "egg", "non-veg", "jain"], "meal": ["lunch", "dinner"] },
+  { "id": "ragi-mudde", "name": "Ragi Mudde (Finger Millet Ball)", "unit": "1 medium ball (150g)", "calories": 180, "protein": 3.8, "carbs": 39.0, "fats": 0.8, "diet": ["veg", "egg", "non-veg", "jain"], "meal": ["lunch", "dinner"] },
+  { "id": "bisi-bele-bath", "name": "Bisi Bele Bath (Home-style)", "unit": "1 katori (200g)", "calories": 245, "protein": 7.2, "carbs": 38.0, "fats": 7.0, "diet": ["veg", "egg", "non-veg"], "meal": ["breakfast", "lunch"] },
+  { "id": "idli-sambar", "name": "Idli with Sambar & Coconut Chutney", "unit": "2 idlis + 1 katori sambar", "calories": 230, "protein": 6.8, "carbs": 41.0, "fats": 4.2, "diet": ["veg", "egg", "non-veg"], "meal": ["breakfast"] },
+  { "id": "neer-dosa", "name": "Neer Dosa", "unit": "2 medium dosas", "calories": 140, "protein": 2.4, "carbs": 28.0, "fats": 1.8, "diet": ["veg", "egg", "non-veg", "jain"], "meal": ["breakfast", "dinner"] },
+  { "id": "hesaru-kalu-palya", "name": "Sprouted Hesaru Kalu (Green Gram) Palya", "unit": "1 katori (150g)", "calories": 165, "protein": 11.5, "carbs": 24.0, "fats": 2.5, "diet": ["veg", "egg", "non-veg", "jain"], "meal": ["lunch", "dinner"] },
+  { "id": "paneer-bhurji", "name": "Low-Oil Paneer Bhurji", "unit": "1 katori (120g)", "calories": 265, "protein": 16.0, "carbs": 5.0, "fats": 19.5, "diet": ["veg", "egg", "non-veg"], "meal": ["lunch", "dinner"] },
+  { "id": "egg-bhurji", "name": "Karnataka Style Egg Bhurji (2 Eggs)", "unit": "1 plate (2 eggs)", "calories": 210, "protein": 13.5, "carbs": 3.0, "fats": 15.5, "diet": ["egg", "non-veg"], "meal": ["breakfast", "dinner"] },
+  { "id": "chicken-curry", "name": "Home-Style Kundapura / Nati Chicken Curry", "unit": "1 katori (180g)", "calories": 290, "protein": 28.0, "carbs": 6.5, "fats": 16.5, "diet": ["non-veg"], "meal": ["lunch", "dinner"] },
+  { "id": "curd-bowl", "name": "Thick Homemade Curd (Mosaru)", "unit": "1 katori (150g)", "calories": 95, "protein": 5.2, "carbs": 6.8, "fats": 4.8, "diet": ["veg", "egg", "non-veg", "jain"], "meal": ["lunch", "dinner", "snack"] }
+]

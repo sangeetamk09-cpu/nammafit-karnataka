@@ -1,0 +1,13 @@
+{
+  "fat_loss": [
+    { "day": "Day 1: Full Body Burn + Steps", "exercises": ["Bodyweight Squats - 3x15", "Push-ups (or Knee Push-ups) - 3x12", "Mountain Climbers - 3x30 sec", "Brisk Walk - 8,000 steps"] },
+    { "day": "Day 2: Core & Cardio Conditioning", "exercises": ["Plank Hold - 3x45 sec", "Jumping Jacks - 4x40 sec", "Lunges - 3x12 per leg", "Surya Namaskar - 8 rounds"] }
+  ],
+  "muscle_gain": [
+    { "day": "Day 1: Upper Body Strength", "exercises": ["Dumbbell / Barbell Bench Press - 4x8", "Bent-Over Rows - 4x10", "Overhead Shoulder Press - 3x10", "Bicep Curls + Tricep Dips - 3x12"] },
+    { "day": "Day 2: Lower Body & Core", "exercises": ["Goblet / Barbell Squats - 4x8", "Romanian Deadlifts - 3x10", "Walking Lunges - 3x12", "Hanging Leg Raises / Crunches - 3x15"] }
+  ],
+  "maintenance": [
+    { "day": "Day 1: Balanced Mobility & Strength", "exercises": ["Surya Namaskar - 6 rounds", "Squats - 3x12", "Push-ups - 3x10", "Brisk 30-min evening walk"] }
+  ]
+}
